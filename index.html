@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Dark Theme</title>
+  </head>
+  <body>
+    <div>
+      <nav>
+        <ul>
+          <li>Hola..</li>
+          <li id="dark">
+  <img id="modeIcon" src="moon.png" alt="mode icon" width="28">
+</li>
+        </ul>
+      </nav>
+    </div>
+    <div class="middle-section">
+      <div class="left-content">
+        <h1>I'm Ankita</h1>
+        <p>
+          I’m a food-obsessed kitchen ninja who loves mixing spices, flipping pans, and accidentally creating masterpieces.
+        </p>
+        <p>Right now, I’m leveling up my cooking game — learning new tricks, new recipes, and trying not to burn everything in the process. 🍳</p>
+        <button class="resume">CLICK ME</button>
+      </div>
+      <div>
+        <img src="panda.png" alt="" srcset="" />
+      </div>
+      
+    </div>
+    <script>
+        var dark = document.getElementById('modeIcon');
+        dark.onclick = function(){
+            document.body.classList.toggle("dark");
+            if(document.body.classList.contains("dark")){
+                dark.src = 'sun.png'
+            }else{
+                dark.src = 'moon.png'
+            }
+        }
+    </script>
+  </body>
+</html>
